@@ -10,6 +10,6 @@
     "run-sequence": "^2.2.1"
   },
   "devDependencies": {
-    "npm-check-updates": "^13.1.1"
+    "npm-check-updates": "^23.1.1"
   }
 }
